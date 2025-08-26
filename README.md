@@ -76,3 +76,4 @@ Pothireddy Gnyana, D. (2025). Airbnb Pricing Dynamics — MSc Business Analytics
 ## Contact 
  Name : Deepika Reddy Pothireddy Gnyana
 Email:deepika-reddy.pothireddy-gnyana@warwick.ac.uk
+Study cities (5): London, New York, Paris, Sydney, Toronto
